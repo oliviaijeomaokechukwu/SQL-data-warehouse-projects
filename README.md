@@ -44,3 +44,12 @@ These insights empower stakeholders with key business metrics, enabling strategi
 ## 🏗️ Data Architecture
 
 ✏️ YOUR WORDS HERE (4): Add the Bronze, Silver, Gold diagram you made in draw.io. Export it as a PNG, upload it to your repository, and link it here.
+---
+
+## 🛡️ License
+
+This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
+
+## 🌟 About Me
+
+Coming soon.
